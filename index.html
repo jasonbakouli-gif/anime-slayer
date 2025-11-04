@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anime Slayer — Free Anime Streaming</title>
+  <meta name="description" content="Anime Slayer — free anime streaming app. Watch latest episodes, movies & OVAs with multi-language subtitles." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#6ee7b7;--glass:rgba(255,255,255,0.03);--maxw:1100px}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e6eef6;background:linear-gradient(180deg,#071026 0%, #071426 60%);-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#6ee7b7,#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:800;color:#06202b}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:0;color:var(--muted);font-size:14px}
+    nav{display:flex;gap:10px}
+    .btn{background:var(--accent);color:#02201a;padding:10px 14px;border-radius:10px;font-weight:600;text-decoration:none}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;color:var(--muted);text-decoration:none}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:22px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:20px;box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+    .hero h2{margin:0 0 10px;font-size:28px}
+    .features{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .feature{background:var(--glass);padding:10px 12px;border-radius:10px;font-size:13px;color:var(--muted)}
+
+    /* Grid */
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:20px;margin-top:20px}
+    .section-title{display:flex;align-items:center;justify-content:space-between}
+    h3{margin:0;font-size:18px}
+    .list{margin-top:12px;color:var(--muted);line-height:1.6}
+    .specs{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+    .spec{display:flex;justify-content:space-between;padding:10px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent)}
+
+    /* Download card */
+    .download-cta{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+    .dl-btn{display:flex;gap:10px;align-items:center;justify-content:center;padding:12px;border-radius:12px;font-weight:700;text-decoration:none}
+    .dl-android{background:linear-gradient(90deg,#4ade80,#06b6d4);color:#012;}
+    .dl-ios{background:linear-gradient(90deg,#60a5fa,#7c3aed);}
+    .dl-emulator{background:linear-gradient(90deg,#f97316,#f43f5e);}
+
+    /* Comparisons */
+    .compare{display:flex;flex-direction:column;gap:10px}
+    .row{display:flex;gap:10px}
+    .pill{padding:8px 10px;border-radius:999px;background:rgba(255,255,255,0.02);color:var(--muted);font-size:13px}
+
+    footer{margin-top:30px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* Responsive */
+    @media (max-width:920px){.hero{grid-template-columns:1fr}[hidden-desktop]{display:none}.grid{grid-template-columns:1fr}.brand h1{font-size:16px}}
+    @media (max-width:520px){.wrap{padding:16px}.logo{width:48px;height:48px}}
+
+    /* Micro interactions */
+    .chip{display:inline-flex;gap:8px;align-items:center;padding:8px 10px;border-radius:999px;background:rgba(0,0,0,0.18);color:var(--accent);font-weight:700}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">AS</div>
+        <div>
+          <h1>Anime Slayer</h1>
+          <p class="lead">Free anime streaming — episodes, movies & OVAs with multi-language subtitles</p>
+        </div>
+      </div>
+      <nav>
+        <a class="ghost" href="#features">Features</a>
+        <a class="ghost" href="#download">Download</a>
+        <a class="btn" href="https://animslayerap.com" target="_blank" rel="noopener">Visit <a href="https://animslayerap.com/"> animslayerap.com</a></a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h2>Watch your favorite anime anytime, anywhere</h2>
+        <p class="muted"><a href="https://animslayerap.com/"> Anime Slayer is a lightweight streaming app</a> (Arabic-based) that gives free access to a huge anime library — from classics to the newest releases. Stream or download episodes in multiple resolutions and watch with Arabic or English subtitles.</p>
+
+        <div class="features" style="margin-top:18px">
+          <span class="feature">HD: 480p • 720p • 1080p</span>
+          <span class="feature">Fast loading • Low buffering</span>
+          <span class="feature">Multi-language subtitles</span>
+          <span class="feature">Daily updates & new episodes</span>
+        </div>
+
+        <div style="margin-top:18px"><a class="btn" href="#download">Get Anime Slayer</a></div>
+
+        <hr style="border:none;height:1px;background:rgba(255,255,255,0.03);margin:18px 0;border-radius:6px" />
+
+        <div style="display:flex;gap:12px;align-items:center;justify-content:space-between">
+          <div>
+            <div class="chip">No subscription</div>
+            <div style="margin-top:8px;color:var(--muted);font-size:13px">Lightweight app, no paywall — perfect for dedicated fans</div>
+          </div>
+          <div style="text-align:right;color:var(--muted);font-size:13px">Safe when downloaded from trusted sources</div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 id="download">Download & Install</h3>
+        <div class="download-cta">
+          <a class="dl-btn dl-android" href="https://animslayerap.com" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L15 8L9 8L12 2Z" fill="white"/></svg>Download APK (Android)</a>
+          <a class="dl-btn dl-ios" href="#" onclick="alert('iOS installation via TestFlight / AltStore: download IPA and follow the third-party store instructions.')">Install on iPhone (via TestFlight/AltStore)</a>
+          <a class="dl-btn dl-emulator" href="#" onclick="alert('Use BlueStacks, NoxPlayer, or LDPlayer. Install the APK from within the emulator.')">Run on PC (Emulator)</a>
+
+          <div style="margin-top:8px;color:var(--muted);font-size:13px">System requirements: Android 5.0+, 200MB free storage, 2GB RAM recommended</div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="grid" style="margin-top:18px">
+      <div class="card">
+        <div class="section-title"><h3>What Is Anime Slayer?</h3><span class="pill">Arabic-based streaming</span></div>
+        <p class="list">Anime Slayer is an Arabic-based anime streaming app built for fans who want free access to episodes, movies, and OVAs. It supports streaming and offline downloads, multiple resolutions, and subtitle options in Arabic and English.</p>
+
+        <div style="margin-top:14px" class="section-title"><h3>Why It's Popular</h3><span class="pill">Free & updated daily</span></div>
+        <p class="list">Popularity comes from free access without subscriptions, light app size, and daily updates with the latest episodes and trending titles.</p>
+
+        <div style="margin-top:14px" class="section-title"><h3>Is It Safe?</h3><span class="pill">Download source matters</span></div>
+        <p class="list">Anime Slayer is generally safe when downloaded from a trusted source like animslayerap.com. Always avoid unknown APK sources and check app permissions.</p>
+
+      </div>
+
+      <aside class="card">
+        <h3>Key Features</h3>
+        <div class="specs">
+          <div class="spec"><strong>HD Streaming</strong><span class="muted">480p • 720p • 1080p</span></div>
+          <div class="spec"><strong>Fast Loading</strong><span class="muted">Optimized servers</span></div>
+          <div class="spec"><strong>Subtitles</strong><span class="muted">Arabic, English & more</span></div>
+          <div class="spec"><strong>Regular Updates</strong><span class="muted">New episodes daily</span></div>
+        </div>
+
+        <div style="margin-top:16px">
+          <h4 style="margin:0 0 8px">Run on Smart TVs</h4>
+          <p class="muted" style="margin:0;font-size:13px">Install the APK on Android TVs via USB or in-browser download for a cinematic experience.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <div class="section-title"><h3>How Anime Slayer Compares</h3><span class="pill">Unofficial vs official</span></div>
+      <div style="margin-top:12px" class="compare">
+        <div class="row"><strong>Anime Slayer</strong><span class="muted">Free, wide library, daily updates</span></div>
+        <div class="row"><strong>Crunchyroll</strong><span class="muted">Officially licensed, ads & premium tiers</span></div>
+        <div class="row"><strong>Netflix</strong><span class="muted">Curated mainstream hits, paid subscription</span></div>
+        <div class="row"><strong>Anistream</strong><span class="muted">Similar content, less subtitle flexibility</span></div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© Anime Slayer — This page is informational. Always download apps from trusted sources and follow local laws regarding copyright.</div>
+    </footer>
+  </main>
+
+  <script>
+    // small accessibility: anchor focus outline
+    document.querySelectorAll('a').forEach(a=>a.addEventListener('focus', ()=>a.style.outline='2px solid rgba(110,231,183,0.28)'));
+  </script>
+</body>
+</html>
